@@ -1,0 +1,11 @@
+
+// ahb_lite_sequencer.sv
+class ahb_lite_sequencer extends uvm_sequencer # (ahb_lite_transaction);
+
+    `uvm_component_utils(ahb_lite_sequencer)
+
+    function new(string name, uvm_component parent);
+        super.new(name, parent);
+    endfunction
+
+endclass : ahb_lite_sequencer
